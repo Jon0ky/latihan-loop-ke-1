@@ -19,6 +19,9 @@ int main() {
 	else if(input == 0) {
 		std::cout << "hhmm";
 	}
+	else {
+		std::cout << "invalid";
+	}
 
 
 
